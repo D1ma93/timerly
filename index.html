@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Timerly — Таймер</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script type="module" src="script.js"></script>
+</head>
+
+<body>
+
+    <main class="app">
+
+        <header class="header">
+            <a href="#" class="logo">timerly<span>.</span></a>
+            <div class="header-label">TIME MANAGEMENT</div>
+        </header>
+
+        <section class="intro">
+            <p class="eyebrow">УПРАВЛЯЙ СВОИМ ВРЕМЕНЕМ</p>
+            <h1>Время работает<br>на тебя.</h1>
+            <p class="subtitle">
+                Установи время и сосредоточься на главном.
+            </p>
+        </section>
+
+        <section class="timer-card">
+
+            <p class="card-label" id="timerStatus">
+                ТАЙМЕР ОБРАТНОГО ОТСЧЁТА
+            </p>
+
+            <div class="timer-circle" id="timerCircle">
+
+                <div class="timer-content">
+
+                    <div class="timer-display" id="timerDisplay">
+                        00:00:00
+                    </div>
+
+                    <p class="timer-caption" id="timerCaption">
+                        ГОТОВ К ЗАПУСКУ
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="timer-inputs">
+
+                <div class="input-group">
+                    <label for="hours">Часы</label>
+                    <input
+                        type="number"
+                        id="hours"
+                        min="0"
+                        max="99"
+                        value="0"
+                    >
+                </div>
+
+                <span class="input-separator">:</span>
+
+                <div class="input-group">
+                    <label for="minutes">Минуты</label>
+                    <input
+                        type="number"
+                        id="minutes"
+                        min="0"
+                        max="59"
+                        value="5"
+                    >
+                </div>
+
+                <span class="input-separator">:</span>
+
+                <div class="input-group">
+                    <label for="seconds">Секунды</label>
+                    <input
+                        type="number"
+                        id="seconds"
+                        min="0"
+                        max="59"
+                        value="0"
+                    >
+                </div>
+
+            </div>
+
+            <div class="controls">
+
+                <button class="start-button" id="startButton">
+                    ▶ Запустить
+                </button>
+
+                <button class="control-button" id="pauseButton" disabled>
+                    Ⅱ Пауза
+                </button>
+
+                <button class="control-button" id="resetButton">
+                    ↺ Сброс
+                </button>
+
+            </div>
+
+            <p class="message" id="message">
+                Выбери время или готовый интервал
+            </p>
+
+        </section>
+
+        <section class="presets-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">БЫСТРЫЙ ВЫБОР</p>
+                    <h2>Готовые интервалы</h2>
+                </div>
+            </div>
+
+            <div class="presets" id="presets">
+
+                <button class="preset-button" data-minutes="1">
+                    1 мин
+                </button>
+
+                <button class="preset-button" data-minutes="5">
+                    5 мин
+                </button>
+
+                <button class="preset-button" data-minutes="10">
+                    10 мин
+                </button>
+
+                <button class="preset-button" data-minutes="15">
+                    15 мин
+                </button>
+
+                <button class="preset-button" data-minutes="30">
+                    30 мин
+                </button>
+
+                <button class="preset-button" data-minutes="60">
+                    60 мин
+                </button>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <span>timerly.</span>
+            <span>Время — твой главный ресурс.</span>
+        </footer>
+
+    </main>
+
+</body>
+</html>
